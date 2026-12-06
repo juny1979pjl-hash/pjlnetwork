@@ -1,0 +1,27 @@
+PUBLICADOR DE REELS - COMO USARLO EN TU PC
+===========================================
+
+1) Copia esta carpeta "publicador" a:  C:\Users\PC\OneDrive\Se Formo\publicador
+
+2) Instalar (solo 1 vez) - en PowerShell:
+   cd "C:\Users\PC\OneDrive\Se Formo\publicador"
+   pip install playwright
+   python -m playwright install chromium
+
+   (Si dice que "python" no existe:  winget install Python.Python.3.12   y abre PowerShell otra vez)
+
+3) Iniciar sesion en Facebook (solo 1 vez):
+   python publicador.py login
+   -> se abre una ventana, entras a tu Facebook, y presionas ENTER en PowerShell.
+
+4) Poner videos en la carpeta "publicar":
+   TRAMPA.mp4  +  TRAMPA.txt
+   El .txt:
+     HORA: 2026-12-06 19:15      (opcional, sin esto sale de una vez)
+     El texto del reel con #hashtags
+
+5) Arrancar:
+   python publicador.py        (se queda vigilando y publica cada uno a su hora)
+   python publicador.py una    (publica lo que este listo y se cierra)
+
+Lo publicado se mueve a "publicados". Si algo falla va a "errores" con una foto de la pantalla.
